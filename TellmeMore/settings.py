@@ -16,7 +16,6 @@ from dotenv import load_dotenv
 load_dotenv()
 GEMINI_API_KEY = os.getenv("AIzaSyAGcp9fYOA-md6dxx5SUmLqk7VJrVp-HYM")
 
-
 #===============================
 from pathlib import Path
 
